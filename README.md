@@ -41,6 +41,7 @@
 <img src="src/assets/preview.jpg" alt="Cucumber club Preview" />
 
 ## 🚀 Запуск проєкту
+```bash
 git clone https://github.com/kozlovoleksii/cucumber-club.git
 cd cucumber-club
 npm install
