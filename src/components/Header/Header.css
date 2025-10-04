@@ -1,0 +1,25 @@
+.header {
+  height: 20vh;
+  text-align: center;
+  background: linear-gradient(
+    to right,
+    rgb(227, 238, 144),
+    rgb(224, 168, 64),
+    rgb(164, 170, 172)
+  );
+  position: relative;
+  border-bottom: 4px solid blue;
+}
+
+.header__info {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.header__title {
+  font-size: 35px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: white;
+}

@@ -1,0 +1,33 @@
+.cart {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: grey;
+  border-radius: 10px;
+}
+
+.cart__info {
+  display: flex;
+  gap: 20px;
+}
+
+.info__name {
+  color: aliceblue;
+}
+.info__count {
+  color: rgba(0, 0, 255, 0.627);
+}
+.cart__btn {
+  padding: 10px;
+  cursor: pointer;
+  background-color: rgba(0, 0, 255, 0.627);
+  border-radius: 10px;
+  color: aliceblue;
+  transition: all 0.3s;
+}
+
+.cart__btn:hover {
+  background-color: rgb(183, 183, 248);
+}

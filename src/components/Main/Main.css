@@ -1,0 +1,34 @@
+.main {
+  padding: 30px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+.main__pagination {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+.btn {
+  padding: 10px 25px;
+  background-color: azure;
+  border-radius: 10px;
+  transition: all 0.3s;
+}
+.btn:hover {
+  color: white;
+  background-color: rgba(0, 0, 255, 0.627);
+}
+
+.btn--disabled,
+.btn--disabled:hover {
+  background-color: rgb(74, 78, 78);
+  color: inherit;
+  cursor: not-allowed;
+}
+
+.main__current-page {
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+}

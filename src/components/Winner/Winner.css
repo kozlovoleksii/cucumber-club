@@ -1,0 +1,24 @@
+.winner {
+    background-color: gold;
+    margin-bottom: 40px;
+    border-radius: 10px;
+    display: flex;
+    min-height: 130px;
+    align-items: center;
+    padding: 15px;
+    justify-content: space-between;
+    border: 5px dotted blue;
+}
+  
+.winner__img img{
+    min-width: 65px;
+    min-height: 65px;
+}
+.winner__name-and-count {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.winner__name {
+    font-size: 28px;
+}
